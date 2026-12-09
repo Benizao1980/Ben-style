@@ -12,11 +12,12 @@ jobs:
       - name: Install graphics system dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev fonts-liberation
+          sudo apt-get install -y --no-install-recommends libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev fonts-liberation
       - name: Install ggplot2 and run existing example
         run: |
           Rscript -e 'install.packages(c("ggplot2", "svglite"), Ncpus = 2); stopifnot(requireNamespace("ggplot2"), requireNamespace("svglite"))'
-          Rscript -e 'grDevices::pdfFonts(Arial = grDevices::pdfFonts("Helvetica")[[1]]); source("examples/r_example.R")'
+          printf '%s\n' 'invisible(grDevices::pdfFonts(Arial = grDevices::pdfFonts("Helvetica")[[1]]))' > "$RUNNER_TEMP/pascoe-r-profile"
+          R_PROFILE_USER="$RUNNER_TEMP/pascoe-r-profile" Rscript examples/r_example.R
           test -s outputs/r_campylobacter_coli_example.pdf
           test -s outputs/r_campylobacter_coli_example.png
           test -s outputs/r_campylobacter_coli_example.svg
