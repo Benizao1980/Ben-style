@@ -1,10 +1,12 @@
 cff-version: 1.2.0
-message: "Please cite this repository if you use or adapt the figure style."
+message: "Please cite this software if you use or adapt the figure style."
 title: "Pascoe Plot Style"
 type: software
 authors:
   - family-names: "Pascoe"
     given-names: "Ben"
-version: 0.3.0
-date-released: 2026-06-24
-license: MIT
+    orcid: "https://orcid.org/0000-0001-6376-5121"
+    affiliation: "Ineos Oxford Institute for Antimicrobial Research, University of Oxford, UK"
+repository-code: "https://github.com/Benizao1980/Ben-style"
+version: "0.3.0"
+license: "MIT"

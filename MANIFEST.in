@@ -1,0 +1,7 @@
+include .zenodo.json CITATION.cff CHANGELOG.md STYLE_GUIDE.md TREE_STYLE_GUIDE.md PROMPT_TEMPLATE.md Makefile AGENTS.md
+graft R
+graft data
+graft docs
+graft examples
+graft scripts
+global-exclude *.py[cod]
