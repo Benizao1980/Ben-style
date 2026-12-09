@@ -1,0 +1,14 @@
+{
+  "title": "Pascoe Plot Style",
+  "description": "Publication-focused styling toolkit for scientific figures in Python and R, with shared palettes, semantic presets and vector-first export.",
+  "upload_type": "software",
+  "version": "0.3.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Pascoe, Ben",
+      "orcid": "0000-0001-6376-5121",
+      "affiliation": "Ineos Oxford Institute for Antimicrobial Research, University of Oxford, UK"
+    }
+  ]
+}
